@@ -6,6 +6,8 @@
 
 * Graphics <- an interface that allows to render a creature on the screen
 
+* Examples <- a bunch of examples of applications that use this package
+
 # Detailed module structure:
 ## Space:
 
@@ -17,3 +19,33 @@
 * PointGenerator - a collection of point sets generators
 
 ![Project Structure](https://raw.githubusercontent.com/slemonide/GraphSpace/master/doc/Structure.png)
+
+## Creature:
+An observer inside the graph space.
+
+### Available methods:
+* Move right/left/up/down
+* Get the node that the creature is placed in
+
+## World:
+Basically, Set<Node<Creature>>.
+
+## Time:
+Implements time progression and time traveling. When getPast is invoked, a new world line is created.
+
+### Available methods:
+* tick - an *abstract* method that ticks the world according to specific implementation,
+preserving the previous world state
+* getPast(int ticks) - returns the world state *ticks* ago
+* getFuture(int ticks) - returns the world state *ticks* in the future
+
+### Other functionality:
+* Keep track of different world lines
+
+## Graphics:
+Interface that requires implementation of a tile-rendering method. Tiles should be squares of a regular size.
+
+### Available methods:
+* render()
+* getSize()
+
