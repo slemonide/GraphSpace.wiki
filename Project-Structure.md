@@ -7,3 +7,10 @@ Project Structure:
 * PointGenerator - a collection of point sets generators
 
 ![Project Structure](https://raw.githubusercontent.com/slemonide/GraphSpace/master/doc/Structure.png)
+
+Node <- creates space
+Creature <- something that can live inside the graph space
+World <- a graph space filled with creatures
+Time <- allows the world to update in discrete ticks
+
+Graphics <- an interface that allows to render a creature on the screen
