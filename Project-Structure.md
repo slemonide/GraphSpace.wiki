@@ -37,7 +37,7 @@ An observer of the graph space. Not placed inside the graph space, but has an as
 * Get the node that the creature is placed in
 
 ## World:
-Basically, Set<Node<Creature>>.
+Basically, Set&ltNode&ltCreature&gt&gt.
 
 ## Time:
 Implements time progression and time traveling. When getPast is invoked, a new world line is created.
