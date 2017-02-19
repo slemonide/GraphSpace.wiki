@@ -49,3 +49,7 @@ Interface that requires implementation of a tile-rendering method. Tiles should 
 * render()
 * getSize()
 
+## Examples:
+* Life - a game of life in the graph space
+* Dungeon - a dungeon crawler in the graph space
+* Wireworld - a wireworld simulation in the graph space
