@@ -1,6 +1,7 @@
 # Modules structure:
 * Space <- creates space
 * Creature <- something that can live inside the graph space
+* Observer <- an immaterial observer
 * World <- a graph space filled with creatures
 * Time <- allows the world to update in discrete ticks
 
@@ -21,7 +22,15 @@
 ![Project Structure](https://raw.githubusercontent.com/slemonide/GraphSpace/master/doc/Structure.png)
 
 ## Creature:
-An observer inside the graph space.
+An creature inside the graph space.
+
+### Available methods:
+* Move right/left/up/down
+* Get the node that the creature is placed in
+* Kill
+
+## Observer:
+An observer of the graph space. Not placed inside the graph space, but has an associated node which is observed.
 
 ### Available methods:
 * Move right/left/up/down
