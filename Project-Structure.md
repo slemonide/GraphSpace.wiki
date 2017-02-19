@@ -1,6 +1,4 @@
-# Project Structure
-
-## Modules structure:
+# Modules structure:
 * Space <- creates space
 * Creature <- something that can live inside the graph space
 * World <- a graph space filled with creatures
@@ -8,8 +6,8 @@
 
 * Graphics <- an interface that allows to render a creature on the screen
 
-## Detailed module structure:
-### Space:
+# Detailed module structure:
+## Space:
 
 * Node - a node in a graph network
 * Path - a path in a network
