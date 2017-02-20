@@ -41,6 +41,7 @@ Basically, Set\<Node\<Creature\>\>.
 
 ## Time:
 Implements time progression and time traveling. When getPast is invoked, a new world line is created.
+It is possible that two or more time lines would attaint the same state. In this case, they should be merged into one time line.
 
 ### Available methods:
 * tick - an *abstract* method that ticks the world according to specific implementation,
