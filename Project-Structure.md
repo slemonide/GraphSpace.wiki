@@ -46,7 +46,7 @@ It is possible that two or more time lines would attaint the same state. In this
 ### What is time?
 
 A time is a graph:
-!(Time Graph)[https://raw.githubusercontent.com/slemonide/GraphSpace/master/doc/timeTravel.png]
+![Time Graph](https://raw.githubusercontent.com/slemonide/GraphSpace/master/doc/timeTravel.png)
 
 
 ### Available methods:
