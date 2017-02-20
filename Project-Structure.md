@@ -49,7 +49,9 @@ Time is a graph:
 ![Time Graph](https://raw.githubusercontent.com/slemonide/GraphSpace/master/doc/timeTravel.png)
 
 Time has a beginning node (yellow) and an arbitrary number of leaf nodes (green).
+
 Each time a `tick` method is used, leaf nodes are updated according to the specified rules. By default, a new leaf node is created.
+
 Notice that sometimes different timelines can converge into one timeline if the world states are equivalent.
 *Question:* How would we handle time keeping when two timelines merge?
 
