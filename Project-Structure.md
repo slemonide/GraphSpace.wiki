@@ -21,6 +21,10 @@
 
 ![Project Structure](https://raw.githubusercontent.com/slemonide/GraphSpace/master/doc/Structure.png)
 
+### Node Network
+A 5x5 Node Network can be represented as a graph:
+![Node Network](https://raw.githubusercontent.com/slemonide/GraphSpace/master/doc/NodeNetwork.png)
+
 ## Creature:
 An creature inside the graph space.
 
