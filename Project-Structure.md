@@ -25,6 +25,9 @@
 A 5x5 Node Network can be represented as a graph:
 ![Node Network](https://raw.githubusercontent.com/slemonide/GraphSpace/master/doc/NodeNetwork.png)
 
+It is also possible to insert a graph in a regular partition of an Euclidean plane, thus effectively breaking the geometry:
+![Node Network with Inserted Node](https://raw.githubusercontent.com/slemonide/GraphSpace/master/doc/NodeNetworkWithInsertedNode.png)
+
 ## Creature:
 An creature inside the graph space.
 
