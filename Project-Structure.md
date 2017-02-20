@@ -5,7 +5,7 @@
 * World <- a graph space filled with creatures
 * Time <- allows the world to update in discrete ticks
 
-* Graphics <- an interface that allows to render a creature on the screen
+* Graphics <- an interface that allows to render a creature on the screen; also contains simple GUI
 
 * Examples <- a bunch of examples of applications that use this package
 
