@@ -43,6 +43,12 @@ Basically, Set\<Node\<Creature\>\>.
 Implements time progression and time traveling. When getPast is invoked, a new world line is created.
 It is possible that two or more time lines would attaint the same state. In this case, they should be merged into one time line.
 
+### What is time?
+
+A time is a graph:
+!(Time Graph)[https://raw.githubusercontent.com/slemonide/GraphSpace/master/doc/timeTravel.png]
+
+
 ### Available methods:
 * tick - an *abstract* method that ticks the world according to specific implementation,
 preserving the previous world state
