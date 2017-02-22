@@ -1,4 +1,4 @@
-    ## Racket-style code model:
+## Racket-style code model:
     
     ;; TimeInstant is Set<Node>
     ;; interp. a set of nodes alive at this instant
