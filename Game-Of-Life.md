@@ -1,6 +1,6 @@
     ## Racket-style code model:
     
-    ;; TimeInstant is Set<Nodes>
+    ;; TimeInstant is Set<Node>
     ;; interp. a set of nodes alive at this instant
     
     ;; Time is List<TimeInstant>
